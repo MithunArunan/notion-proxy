@@ -8,6 +8,6 @@ There is no build or test suite. Before a change is done, `node --check website.
 
 ## How changes land
 
-- Work on a branch, open a pull request and request Mithun's review. He merges. Never push to `main` and never merge your own PR.
+- Work on a branch, open a pull request and request Mithun's review. He merges. Never push to `master` and never merge your own PR.
 - Put anything Mithun has to decide in the PR description.
 - No tokens, addresses or personal data in git, PRs or issues. Anything committed here is public.
